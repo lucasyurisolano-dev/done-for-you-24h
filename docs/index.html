@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Done-For-You in 24 Hours (Zero Coding) — $49 / $99 Flat USD</title>
+  <meta name="description" content="Custom lead-capture landing pages and Zapier/Make workflow migrations delivered ready-to-use in 24 hours for solopreneurs, Substack creators, freelancers, and small US/EU businesses. Pay via PayPal Invoice. Zero subscriptions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Done-For-You in 24 Hours (Zero Coding) — $49 &amp; $99 USD" />
+  <meta property="og:description" content="Get a custom lead-capture landing page or Zapier/Make workflow migration delivered ready-to-use in 24 hours. Flat PayPal Invoice, zero subscriptions." />
+  <meta property="og:url" content="https://lucasyurisolano-dev.github.io/done-for-you-24h/" />
+  <style>
+    :root {
+      --bg: #fafaf9;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-dark: #115e59;
+      --accent-soft: #f0fdfa;
+      --blue: #1d4ed8;
+      --radius: 14px;
+      --shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 0;
+      gap: 16px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand span { color: var(--accent); }
+    .nav-links { display: flex; gap: 18px; align-items: center; font-size: 0.92rem; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 500; }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-cta {
+      background: var(--ink);
+      color: #fff !important;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-weight: 600 !important;
+    }
+    .hero { padding: 64px 0 44px; text-align: center; }
+    .pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      border: 1px solid #99f6e4;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4.8vw, 3.25rem);
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin: 0 auto 18px;
+      max-width: 800px;
+    }
+    .lead {
+      font-size: clamp(1.04rem, 2vw, 1.2rem);
+      color: var(--muted);
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 22px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-secondary { background: var(--surface); color: var(--ink); border-color: var(--border); }
+    .btn-secondary:hover { border-color: #cbd5e1; }
+    .trust-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+    .trust-strip span::before { content: "✓ "; color: var(--accent); font-weight: 800; }
+    section { padding: 42px 0; }
+    h2 {
+      font-size: clamp(1.5rem, 3vw, 2.05rem);
+      letter-spacing: -0.02em;
+      margin: 0 0 10px;
+      text-align: center;
+    }
+    .sub {
+      text-align: center;
+      color: var(--muted);
+      max-width: 640px;
+      margin: 0 auto 30px;
+      font-size: 0.98rem;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 20px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--accent);
+      position: relative;
+    }
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      background: var(--accent);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .badge-muted {
+      background: #e2e8f0;
+      color: var(--ink);
+    }
+    .price {
+      font-size: 2.5rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin: 4px 0;
+    }
+    .price small {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .card h3 { margin: 0 0 6px; font-size: 1.25rem; }
+    .card p { margin: 0 0 14px; color: var(--muted); font-size: 0.95rem; }
+    ul.check {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      flex: 1;
+    }
+    ul.check li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      font-size: 0.94rem;
+      color: var(--ink);
+    }
+    ul.check li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 800;
+    }
+    .step-num {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent-dark);
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 12px;
+    }
+    .order-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+      box-shadow: var(--shadow);
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .order-wrap h2 { text-align: left; margin-bottom: 6px; }
+    .order-wrap .sub { text-align: left; margin: 0 0 22px; max-width: none; }
+    .field { margin-bottom: 16px; }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      margin-bottom: 6px;
+      color: var(--ink);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 0.96rem;
+      font-family: inherit;
+      color: var(--ink);
+      background: #fff;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid #99f6e4;
+      border-color: var(--accent);
+    }
+    textarea { min-height: 92px; resize: vertical; }
+    .notice-box {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 13px 15px;
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin: 16px 0;
+    }
+    .notice-box strong { color: var(--ink); }
+    .status-msg {
+      margin-top: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      min-height: 22px;
+    }
+    .fallback-row {
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    .btn-mini {
+      padding: 7px 12px;
+      font-size: 0.84rem;
+      border-radius: 8px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--ink);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .btn-mini:hover { background: #f1f5f9; }
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+      margin-bottom: 12px;
+    }
+    .faq-item h3 { margin: 0 0 6px; font-size: 1.02rem; }
+    .faq-item p { margin: 0; color: var(--muted); font-size: 0.93rem; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 42px;
+      margin-top: 32px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 620px) {
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { padding: 44px 0 28px; }
+      .order-wrap { padding: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">SwiftSetup<span>24</span></a>
+      <nav class="nav-links">
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How It Works</a>
+        <a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#instant-order">Order Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <div class="pill">Done-For-You in 24 Hours · Zero Coding</div>
+        <h1>Get Your Lead Page or Automation Built &amp; Live Tomorrow — Without Touching Code.</h1>
+        <p class="lead">
+          Made for solopreneurs, Substack creators, freelancers, and small US &amp; EU businesses.
+          Pick a flat one-time package, pay safely via official <strong>PayPal Invoice</strong>, and receive your ready-to-use setup in 24 hours.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#instant-order">Start Your 24h Order ($49 / $99)</a>
+          <a class="btn btn-secondary" href="#pricing">Compare Packages</a>
+        </div>
+        <div class="trust-strip">
+          <span>Pay via PayPal Invoice</span>
+          <span>Zero subscriptions</span>
+          <span>24-hour delivery</span>
+          <span>14-day EU/UK withdrawal notice included</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="wrap">
+        <h2>Simple, Flat USD Pricing</h2>
+        <p class="sub">One transparent payment per project. No retainers, no surprise add-ons, and no software headaches.</p>
+        <div class="grid-2">
+          <div class="card">
+            <span class="badge badge-muted">24-Hour Express</span>
+            <h3>Single Deliverable</h3>
+            <div class="price">$49 <small>USD · one-time</small></div>
+            <p>Choose the one bottleneck you want off your plate by tomorrow:</p>
+            <ul class="check">
+              <li><strong>Option A:</strong> 1 custom, mobile-ready lead-capture landing page (hosted free with $0/month hosting fees)</li>
+              <li><strong>Option B:</strong> 1 Zapier or Make workflow migrated and delivered ready-to-use to cut your monthly automation bill</li>
+              <li>Connected straight to your business inbox or spreadsheet</li>
+              <li>1 round of copy or layout adjustments included</li>
+              <li>Delivered ready to launch within 24 hours</li>
+            </ul>
+            <a class="btn btn-secondary select-plan" data-plan="$49 USD — 24h Express (1 Custom Lead-Capture Landing Page OR 1 Zapier/Make Migration Workflow)" href="#instant-order">Choose $49 Express</a>
+          </div>
+
+          <div class="card featured">
+            <span class="badge">Most Popular · Q1 2027</span>
+            <h3>Q1 2027 Complete Setup</h3>
+            <div class="price">$99 <small>USD · one-time</small></div>
+            <p>Everything you need to capture leads and automate follow-ups cleanly for 2027:</p>
+            <ul class="check">
+              <li>1 custom, conversion-focused landing page tailored to your offer</li>
+              <li>Lead capture wired directly to your inbox, newsletter, or sheet</li>
+              <li>1 complete automated workflow (or Zapier/Make migration) tested end-to-end</li>
+              <li>Plain-English handover guide (zero technical jargon)</li>
+              <li>Priority 24–48 hour delivery + 7 days of post-launch adjustments</li>
+            </ul>
+            <a class="btn btn-primary select-plan" data-plan="$99 USD — Q1 2027 Complete Setup (Landing Page + Lead Capture + Automated Workflow)" href="#instant-order">Choose $99 Complete Setup</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <div class="wrap">
+        <h2>How It Works (Zero Back-and-Forth)</h2>
+        <p class="sub">Built for busy founders and writers who want results without sitting on discovery calls.</p>
+        <div class="grid-3">
+          <div class="card">
+            <div class="step-num">1</div>
+            <h3>Send a 2-Sentence Brief</h3>
+            <p>Pick $49 or $99 below, enter your email, and describe your offer, newsletter, or Zapier/Make workflow.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">2</div>
+            <h3>Pay Your PayPal Invoice</h3>
+            <p>We send an official USD PayPal Invoice straight to your inbox. Pay by PayPal or card with zero recurring subscription.</p>
+          </div>
+          <div class="card">
+            <div class="step-num">3</div>
+            <h3>Receive It Ready in 24h</h3>
+            <p>We build, test, and deliver your live lead-capture page or workflow ready for immediate use — with zero coding required from you.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="instant-order">
+      <div class="wrap">
+        <div class="order-wrap">
+          <h2>Request Your USD PayPal Invoice</h2>
+          <p class="sub">No calls required. Submit your brief below and receive an official USD PayPal Invoice at your email address within minutes.</p>
+
+          <form id="direct-order-form" action="https://formsubmit.co/mqbmv8g1@mail.grokbot.com" method="POST">
+            <input type="hidden" name="_subject" value="New Order Request — Done-For-You 24h ($49 / $99 USD)" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+
+            <div class="field">
+              <label for="order-tier">Select Package</label>
+              <select id="order-tier" name="plan" required>
+                <option value="$49 USD — 24h Express (1 Custom Lead-Capture Landing Page OR 1 Zapier/Make Migration Workflow)">$49 USD — 24h Express (1 Custom Landing Page OR 1 Zapier/Make Migration)</option>
+                <option value="$99 USD — Q1 2027 Complete Setup (Landing Page + Lead Capture + Automated Workflow)">$99 USD — Q1 2027 Complete Setup (Landing + Lead Capture + Workflow)</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="order-email">Your Email (for PayPal Invoice &amp; Delivery)</label>
+              <input id="order-email" name="email" type="email" placeholder="you@yourbusiness.com" required />
+            </div>
+
+            <div class="field">
+              <label for="order-note">Short Project Brief (1–3 sentences)</label>
+              <textarea id="order-note" name="notes" placeholder="Example: I run a Substack newsletter and need a clean landing page to capture consulting leads, or I want to move my 3-step Zapier lead workflow to a zero-monthly-fee setup." required></textarea>
+            </div>
+
+            <div class="notice-box">
+              <strong>Pay via PayPal Invoice — zero subscription, 14-day EU/UK withdrawal notice included.</strong><br />
+              EU &amp; UK Consumers: Under the EU Consumer Rights Directive (2011/83/EU) and UK Consumer Contracts Regulations, you have a 14-day statutory right of withdrawal. By paying your PayPal Invoice and requesting immediate start within 24 hours, you expressly consent to immediate performance of this bespoke service and acknowledge that once fully delivered, the statutory right of withdrawal no longer applies.
+            </div>
+
+            <button class="btn btn-primary" id="order-submit-btn" type="submit" style="width:100%;">Request Official PayPal Invoice</button>
+            <div class="status-msg" id="order-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="fallback-row">
+            <span>Prefer email directly?</span>
+            <a class="btn-mini" id="mailto-fallback" href="mailto:mqbmv8g1@mail.grokbot.com?subject=Order%20Request%20%E2%80%94%20Done-For-You%2024h%20(%2449%20or%20%2499%20USD)&body=Package%20(%2449%20or%20%2499)%3A%20%0ABusiness%20Email%3A%20%0AProject%20Brief%3A%20">Open Email App</a>
+            <button class="btn-mini" id="copy-email-btn" type="button">Copy Order Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq">
+      <div class="wrap" style="max-width:760px;">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <h3>Do I need any technical skills or coding knowledge?</h3>
+          <p>None at all. You tell us what you want to capture or automate in plain English, and we deliver the finished page or workflow tested and ready to use.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Is there any recurring subscription or hidden fee?</h3>
+          <p>No. Both the $49 Express and $99 Q1 2027 Complete Setup are flat one-time USD PayPal Invoices. Your custom landing page can run on free hosting with $0/month platform fees.</p>
+        </div>
+        <div class="faq-item">
+          <h3>Who is this best suited for?</h3>
+          <p>Solopreneurs, Substack writers, independent consultants, freelancers, and small US/EU businesses who want a sharp lead page or lower automation costs without spending weekends troubleshooting tools.</p>
+        </div>
+        <div class="faq-item">
+          <h3>When does the 24-hour clock start?</h3>
+          <p>As soon as your PayPal Invoice is settled and your brief is confirmed. Most $49 Express orders are delivered in under 24 hours; $99 Complete Setups take 24–48 hours.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>SwiftSetup24</strong> · Done-For-You in 24 Hours (Zero Coding) · Direct Orders: <code>mqbmv8g1@mail.grokbot.com</code></p>
+      <p>Pay via PayPal Invoice — zero subscription, 14-day EU/UK withdrawal notice included.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const ORDER_EMAIL = "mqbmv8g1@mail.grokbot.com";
+      const form = document.getElementById("direct-order-form");
+      const tierSelect = document.getElementById("order-tier");
+      const emailInput = document.getElementById("order-email");
+      const noteInput = document.getElementById("order-note");
+      const submitBtn = document.getElementById("order-submit-btn");
+      const statusEl = document.getElementById("order-status");
+      const copyBtn = document.getElementById("copy-email-btn");
+
+      document.querySelectorAll(".select-plan").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const plan = btn.getAttribute("data-plan");
+          if (plan) tierSelect.value = plan;
+        });
+      });
+
+      if (copyBtn) {
+        copyBtn.addEventListener("click", function () {
+          navigator.clipboard.writeText(ORDER_EMAIL).then(function () {
+            copyBtn.textContent = "Copied: " + ORDER_EMAIL;
+            setTimeout(function () { copyBtn.textContent = "Copy Order Email"; }, 2500);
+          });
+        });
+      }
+
+      form.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const emailVal = (emailInput.value || "").trim();
+        const planVal = tierSelect.value;
+        const noteVal = (noteInput.value || "").trim();
+        if (!emailVal || !noteVal) return;
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = "Sending Request...";
+        statusEl.style.color = "#0f766e";
+        statusEl.textContent = "Submitting your PayPal Invoice request...";
+
+        try {
+          const resp = await fetch("https://formsubmit.co/ajax/" + ORDER_EMAIL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({
+              plan: planVal,
+              email: emailVal,
+              notes: noteVal,
+              source: "done-for-you-24h",
+              _subject: "New Order Request: " + planVal,
+              _captcha: "false",
+              _template: "table"
+            })
+          });
+          if (!resp.ok) throw new Error("HTTP " + resp.status);
+          statusEl.style.color = "#0f766e";
+          statusEl.textContent = "Request received! Your official USD PayPal Invoice will arrive at " + emailVal + " shortly.";
+          form.reset();
+        } catch (err) {
+          statusEl.style.color = "#b45309";
+          statusEl.textContent = "Could not send automatically. Please click 'Open Email App' or send your brief directly to " + ORDER_EMAIL + ".";
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = "Request Official PayPal Invoice";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
